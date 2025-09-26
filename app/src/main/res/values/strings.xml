@@ -1,0 +1,97 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">Нэгж хөрвүүлэгч</string>
+
+    <!-- Main screen -->
+    <string name="select_type">Хөрвүүлгийн төрлөө сонгоно уу</string>
+    <string name="length">Урт</string>
+    <string name="mass">Масс</string>
+    <string name="time">Хугацаа</string>
+    <string name="temperature">Температур</string>
+    <string name="electric_current">Цахилгаан гүйдэл</string>
+    <string name="luminous_intensity">Гэрлийн хүч</string>
+    <string name="amount_of_substance">Бодисын хэмжээ</string>
+
+    <!-- Converter screen -->
+    <string name="from_unit">Хөрвүүлэх нэгж</string>
+    <string name="to_unit">Хөрвүүлэгдэх нэгж</string>
+    <string name="input_value">Утга оруулна уу</string>
+    <string name="output_value">Үр дүн</string>
+    <string name="converter">Хөрвүүлэх</string>
+    <string name="result">Үр дүн:</string>
+
+        <!-- Length units -->
+        <string-array name="length_units">
+            <item>метр (m)</item>
+            <item>километр (km)</item>
+            <item>сантиметр (cm)</item>
+            <item>миллиметр (mm)</item>
+            <item>микрометр (µm)</item>
+            <item>нанометр (nm)</item>
+            <item>майл (mile)</item>
+            <item>ярд (yard)</item>
+            <item>фут (ft)</item>
+            <item>инч (inch)</item>
+            <item>гэрлийн жил (ly)</item>
+        </string-array>
+
+        <!-- Mass units -->
+        <string-array name="mass_units">
+            <item>килограмм (kg)</item>
+            <item>грамм (g)</item>
+            <item>миллиграмм (mg)</item>
+            <item>метр тон (t)</item>
+            <item>лонг тон</item>
+            <item>шорт тон</item>
+            <item>фунт (lb)</item>
+            <item>унци (oz)</item>
+            <item>карат (ct)</item>
+            <item>атом масс нэгж (amu)</item>
+        </string-array>
+
+        <!-- Temperature units -->
+        <string-array name="temperature_units">
+            <item>Цельс (°C)</item>
+            <item>Кельвин (K)</item>
+            <item>Фаренгейт (°F)</item>
+        </string-array>
+
+        <!-- Time units -->
+        <string-array name="time_units">
+            <item>секунд (s)</item>
+            <item>миллисекунд (ms)</item>
+            <item>микросекунд (µs)</item>
+            <item>наносекунд (ns)</item>
+            <item>пикосекунд (ps)</item>
+            <item>минут (min)</item>
+            <item>цаг (h)</item>
+            <item>өдөр</item>
+            <item>долоо хоног</item>
+            <item>сар</item>
+            <item>жил</item>
+        </string-array>
+
+        <!-- Electric current units -->
+        <string-array name="current_units">
+            <item>ампер (A)</item>
+            <item>миллиампер (mA)</item>
+            <item>микроампер (µA)</item>
+            <item>килоампер (kA)</item>
+        </string-array>
+
+        <!-- Luminous intensity units -->
+        <string-array name="luminous_units">
+            <item>кандела (cd)</item>
+            <item>люмен (lm)</item>
+            <item>люкс (lx)</item>
+        </string-array>
+
+        <!-- Amount of substance units -->
+        <string-array name="substance_units">
+            <item>моль (mol)</item>
+            <item>миллимоль (mmol)</item>
+            <item>микромоль (µmol)</item>
+            <item>атомын нэгж</item>
+        </string-array>
+
+    </resources>

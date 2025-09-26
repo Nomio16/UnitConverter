@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1976D2</color> <!-- Хөх (primary өнгө) -->
+    <color name="primaryVariant">#1565C0</color> <!-- Илүү бараан хөх -->
+    <color name="secondary">#caedf9</color> <!-- Цэнхэр (secondary өнгө) -->
+    <color name="background">#edf9fd</color> <!-- Цагаан фон -->
+    <color name="surface">#F5F5F5</color> <!-- Card, container фон -->
+    <color name="textPrimary">#212121</color> <!-- Хар ойрхон -->
+    <color name="textSecondary">#757575</color> <!-- Саарал текст -->
+    <color name="buttonText">#FFFFFF</color> <!-- Цагаан товчны текст -->
+</resources>
